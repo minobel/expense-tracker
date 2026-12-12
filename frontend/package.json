@@ -19,5 +19,8 @@
   },
   "devDependencies": {
     "eslint": "^9.25.1"
+  },
+  "overrides": {
+    "cross-spawn": "7.1.2"
   }
 }
