@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "cross-spawn": "^7.1.0"
+  }
+}
