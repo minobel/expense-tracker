@@ -1,4 +1,8 @@
+
 FROM node:22-alpine
+
+# Update the global npm bundled with the Node image
+RUN npm install --global npm@latest
 
 WORKDIR /app
 
@@ -10,3 +14,4 @@ COPY src ./src
 EXPOSE 5000
 
 CMD ["node", "src/server.js"]
+
